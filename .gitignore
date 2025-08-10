@@ -1,0 +1,68 @@
+# Claude config/cache
+.claude
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints
+
+# === PhoWhisper / Whisper ===
+# Model files (large)
+*.bin
+*.pt
+*.onnx
+*.npz
+
+# Faster-Whisper / CTranslate2 models
+models/
+ct2_models/
+
+# Temporary cache
+whisper_cache/
+whisper-temp/
+whisper_output/
+outputs/
+tmp/
+temp/
+
+# === Audio & transcription outputs ===
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.ogg
+*.webm
+*.txt
+*.srt
+*.vtt
+*.json
+
+# === Logs ===
+*.log
+
+# === OS-generated ===
+.DS_Store
+Thumbs.db
+
+# === IDE/project files ===
+.vscode/
+.idea/
+*.iml
+
+# === Environment/config ===
+.env
+.env.*
+*.secret
+config.json
